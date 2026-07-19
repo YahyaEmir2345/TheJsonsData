@@ -1,10 +1,10 @@
 {
   "HyperBoot": {
-    "downloadlink":"https://github.com/YahyaEmir2345/HyperBoot-OS-Catalog/releases/download/HyperBoot_Alpha/HyperBoot_Alpha_0_1_1_win_x64.zip"
+    "downloadlink":"https://github.com/YahyaEmir2345/HyperBoot-OS-Catalog/releases/download/HyperBoot_Alpha/HyperBoot_Alpha_0_1_1_win_x64.zip",
     "description": "HyperBoot is an C# WinForms-based multi-boot management utility. \n It allows users to download Linux distribution ISO files directly within the application and automates the process of converting them into bootable USB media via Ventoy integration. \n In short, it is a practical system tool that combines ISO downloading and Ventoy-based multi-boot USB creation into a single interface."
   },
   "Mindora": {
-    "downloadlink": "https://github.com/YahyaEmir2345/Mindora/releases/download/Mindora_0.2.1.1/Mindora.Core.zip"
+    "downloadlink": "https://github.com/YahyaEmir2345/Mindora/releases/download/Mindora_0.2.1.1/Mindora.Core.zip",
     "description": "Mindora is a modern system utility that makes it incredibly easy to install libraries and add links to smartboards. \n Currently in its Alpha stage, this project was developed in Turkey and in the Turkish language, specifically tailored to the Turkish education system and smartboard infrastructure."
   }
 }
